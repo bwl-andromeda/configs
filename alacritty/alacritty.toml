@@ -1,0 +1,13 @@
+[window]
+opacity = 0.8
+
+[font]
+normal = { family="Iosevka NF" }
+size = 14.0
+
+[mouse]
+
+hide_when_typing=true
+
+[selection]
+save_to_clipboard=true
